@@ -14,17 +14,37 @@ index = faiss.read_index(
 with open(BASE_DIR / "knowledge_chunks.pkl", "rb") as file:
     chunks = pickle.load(file)
 
-model = TextEmbedding(
-    model_name="sentence-transformers/all-MiniLM-L6-v2",
-    threads=1
-)
+from threading import Lock
+
+model = None
+model_lock = Lock()
+
+
+def get_model():
+    global model
+
+    if model is None:
+        with model_lock:
+            if model is None:
+                print("Loading FastEmbed model...", flush=True)
+
+                model = TextEmbedding(
+                    model_name="sentence-transformers/all-MiniLM-L6-v2",
+                    threads=1
+                )
+
+                print("FastEmbed model loaded.", flush=True)
+
+    return model
 
 def retrieve_context(question: str, top_k: int = 5) -> str:
 
+    embedding_model = get_model()
+
     query_embedding = np.array(
-    list(model.embed([question])),
-    dtype=np.float32
-)
+        list(embedding_model.embed([question])),
+        dtype=np.float32
+    )
 
     faiss.normalize_L2(query_embedding)
 
