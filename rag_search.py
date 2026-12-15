@@ -1,7 +1,9 @@
 import faiss
 import pickle
+import numpy as np
+
 from pathlib import Path
-from sentence_transformers import SentenceTransformer
+from fastembed import TextEmbedding
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -12,18 +14,19 @@ index = faiss.read_index(
 with open(BASE_DIR / "knowledge_chunks.pkl", "rb") as file:
     chunks = pickle.load(file)
 
-model = SentenceTransformer(
-    "sentence-transformers/all-MiniLM-L6-v2"
+model = TextEmbedding(
+    model_name="sentence-transformers/all-MiniLM-L6-v2",
+    threads=1
 )
-
 
 def retrieve_context(question: str, top_k: int = 5) -> str:
 
-    query_embedding = model.encode(
-        [question],
-        convert_to_numpy=True,
-        normalize_embeddings=True
-    )
+    query_embedding = np.array(
+    list(model.embed([question])),
+    dtype=np.float32
+)
+
+    faiss.normalize_L2(query_embedding)
 
     scores, indices = index.search(
         query_embedding,

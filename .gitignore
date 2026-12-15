@@ -6,3 +6,4 @@ __pycache__/
 .vscode/
 .cache/
 test_gemini.py
+test_embeddings.py
