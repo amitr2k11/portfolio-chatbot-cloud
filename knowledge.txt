@@ -1,6 +1,6 @@
 AMIT RANJAN — DETAILED PORTFOLIO CHATBOT KNOWLEDGE BASE
 Version: Product-first career positioning — December 2026
-Primary sources: Amit's Product Manager, Data Product Owner, Product Analyst and Data Analyst CV versions, his portfolio and the user's approved career positioning. The public portfolio and LinkedIn links identify the professional profile; this file does not claim to be a live LinkedIn synchronization.
+Primary sources: Amit's Product Manager, Data Product Owner and Product Analyst versions, his portfolio and the user's approved career positioning. The public portfolio and LinkedIn links identify the professional profile; this file does not claim to be a live LinkedIn synchronization.
 Additional project context: Details Amit has previously shared while building portfolio projects. These are identified separately from CV claims.
 Purpose: Help recruiters, hiring managers and portfolio visitors understand Amit's background, capabilities, work examples and career focus.
 
@@ -17,7 +17,7 @@ Professional positioning:
 Amit Ranjan is a data- and AI-driven product professional with 4+ years of experience across B2B SaaS, MarTech and FleetTech. He uses customer problems and data insights to inform product strategy, discovery, roadmap priorities, delivery and measurable outcomes. His background combines product management and ownership with product analytics, experimentation and collaboration with Engineering, Design, Data Science, Customer Success and Operations. He holds an MBA in Information Technology from IIIT Allahabad.
 
 Experience wording:
-- Use the approved unified public positioning: 4+ years of professional experience. The Data Product Owner, Product Analyst and Data Analyst CVs also use 4+ years.
+- Use the approved unified public positioning: 4+ years of professional experience. The Data Product Owner and Product Analyst also use 4+ years.
 - The Product Manager CV rounds the experience to five years; use 4+ years consistently rather than implying additional employment or rounding up.
 - Professional experience spans August 2021 to December 2025. Do not count the time since the most recent employment ended as additional experience.
 
@@ -41,7 +41,6 @@ How to position his hybrid profile:
 
 ACOUSTIC
 Title in Product Management CV: Product Consultant
-Title in Data Analyst CV: Product Consultant (Data & Analytics Focus)
 Location: Pune, Maharashtra
 Dates: October 2024 – December 2025. This was Amit's most recent documented role; it ended in December 2025. Do not describe it as his current employer. Amit is available to join immediately.
 Business context in CV: Enterprise B2B MarTech platform.
@@ -56,17 +55,17 @@ Product discovery and delivery:
 Analytics and measurable outcomes:
 - Built SQL-based KPI dashboards tracking activation, retention, time-to-value and campaign performance across 50K+ user interactions for enterprise B2B marketing clients.
 - Analysed user behaviour using SQL and Mixpanel, using funnel analysis to identify onboarding bottlenecks.
-- The Product Management CV reports an 18% increase in AI feature adoption and a 20% reduction in time-to-value.
-- The Product Management CV reports a 33% reduction in onboarding-related support tickets and 20% less data-entry rework.
-- The Data Analyst CV reports 15% improvement in conversion efficiency and 20% improvement in onboarding completion.
-- The Data Analyst CV reports that campaign-readiness metrics improved operational efficiency by 25% and supported 25% user growth in six months.
+- The Product Management  reports an 18% increase in AI feature adoption and a 20% reduction in time-to-value.
+- The Product Management  reports a 33% reduction in onboarding-related support tickets and 20% less data-entry rework.
+- The Product Analyst reports 15% improvement in conversion efficiency and 20% improvement in onboarding completion.
+- The Product Analyst reports that campaign-readiness metrics improved operational efficiency by 25% and supported 25% user growth in six months.
 - Co-authored a data migration playbook with Engineering; root cause analysis and cohort tracking helped reduce data issues by 30%.
 
 How the assistant should explain Acoustic:
 Amit worked at the intersection of enterprise MarTech product delivery and analytics. On the product side, he worked on discovery and PRDs for AI-powered campaign recommendations and collaborated with technical and business teams. On the analytics side, he used SQL, Mixpanel, dashboards and experimentation to understand activation, retention, onboarding and campaign performance. Keep each metric tied to the specific CV statement above; do not combine all percentages into one project or imply they share the same measurement basis.
 
 RWAZI
-Title: Product Analyst
+Title: Product Owner
 Location: US (Remote)
 Dates: February 2023 – September 2024
 
@@ -84,7 +83,7 @@ How the assistant should explain Rwazi:
 Amit's Rwazi work focused on product analytics at scale. He analysed millions of user behaviour records, developed reporting workflows and dashboards, investigated product funnels and cohorts, and translated findings into recommendations for Product, Engineering and Operations stakeholders.
 
 SOLERA
-Title: Product Analyst
+Title: Product Owner
 Location: Bangalore, Karnataka
 Dates: April 2022 – January 2023
 Business context in CV: Global fleet and insurance software.
@@ -105,14 +104,10 @@ How the assistant should explain Solera:
 Amit combined product backlog and sprint prioritisation with analytics for fleet and insurance software. His CV describes work on the MAN Driver Application, route optimisation and EV fleet-management capabilities, acceptance criteria for ML-based features, customer segmentation and SQL data validation.
 
 LOCONAV
-Title discrepancy:
-- Product Management CV lists the title “Associate”.
-- Data Analyst CV lists the title “Business Analyst”.
-- Do not choose one as the definitive official title. If asked, explain that the two CV versions use different titles and that Amit should confirm the official designation.
-
+Title: Business Analyst
 Location: Gurugram, Haryana
 Dates: August 2021 – March 2022
-Business context in Data Analyst CV: India-based fleet management SaaS.
+Business context: India-based fleet management SaaS.
 
 Product and customer work:
 - Led product discovery and UX redesign of mobile navigation workflows using behavioural analytics and predefined success metrics.
@@ -120,10 +115,10 @@ Product and customer work:
 - Translated 100+ customer pain points and behavioural insights into feature requirements and product opportunities with Product Managers.
 - Analysed user behaviour, customer feedback and stakeholder inputs to identify feature adoption opportunities, optimise user journeys and define API integration requirements.
 
-Additional outcomes in Data Analyst CV:
+Additional outcomes in CV:
 - Customer behaviour analysis using SQL and Python, cohort analysis and segmentation to identify churn patterns and growth opportunities.
-- The Data Analyst CV reports 25% higher user engagement, 20% higher task completion, a 20% increase in sales, 10% churn reduction and 40% faster decision turnaround.
-- Do not imply all these outcomes came from one initiative. Attribute them to the Data Analyst CV's LocoNav experience.
+- The reports 25% higher user engagement, 20% higher task completion, a 20% increase in sales, 10% churn reduction and 40% faster decision turnaround.
+- Do not imply all these outcomes came from one initiative. Attribute them to the LocoNav experience.
 
 ============================================================
 3. PORTFOLIO PROJECTS — CV-DOCUMENTED
@@ -131,7 +126,7 @@ Additional outcomes in Data Analyst CV:
 
 E-COMMERCE GROWTH ANALYTICS
 - Analysed 66M+ e-commerce events using SQL and Python.
-- The Data Analyst CV describes a funnel with 4.5M+ viewers, 980K+ cart additions and 485K+ purchases.
+- The describes a funnel with 4.5M+ viewers, 980K+ cart additions and 485K+ purchases.
 - Built cohort and LTV models and Power BI dashboards to identify funnel drop-offs and revenue growth opportunities.
 - Focus areas include conversion funnels, customer retention, lifetime value and identifying opportunities for business improvement.
 - The public project reports 21.75% view-to-cart, 49.51% cart-to-purchase and 10.77% overall funnel conversion; view-to-cart was the largest drop-off. Prioritize investigation and targeted product experiments, not an unsupported claim of realized uplift.
@@ -141,7 +136,7 @@ E-COMMERCE GROWTH ANALYTICS
 SALES FORECASTING ENGINE
 - Developed forecasting models using Random Forest and XGBoost.
 - Used Python, feature engineering and seasonality.
-- The existing Data Analyst CV reports 12.46% MAPE. The currently published dashboard uses chronological historical holdout evaluation, not walk-forward unless repeated across forecast origins. Historical repository values can differ by model and horizon; do not present CV metrics as current validated results.
+- The existing reports 12.46% MAPE. The currently published dashboard uses chronological historical holdout evaluation, not walk-forward unless repeated across forecast origins. Historical repository values can differ by model and horizon; do not present CV metrics as current validated results.
 - Built a Streamlit dashboard to compare historical holdout predictions against observed revenue and communicate errors for business planning. This is an independent case study, not a production forecasting system or an unseen multi-step future forecast. Feature-leakage checks and calibrated uncertainty are necessary before operational use.
 - Repository: https://github.com/amitr2k11/ecommerce-revenue-forecast-dashboard
 
