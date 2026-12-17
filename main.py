@@ -1,6 +1,8 @@
 
 import os
 import logging
+from hashlib import sha256
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -18,7 +20,8 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-RELEASE = "product-portfolio-v2"
+RELEASE = "product-portfolio-v2.1"
+KNOWLEDGE_REVISION = sha256(Path(__file__).with_name("knowledge.txt").read_bytes()).hexdigest()[:12]
 
 def get_client():
     api_key = os.getenv("GEMINI_API_KEY")
@@ -26,7 +29,7 @@ def get_client():
         raise HTTPException(status_code=503, detail="AI service is not configured.")
     return genai.Client(api_key=api_key)
 
-app = FastAPI(title="Amit Portfolio AI Assistant", version="2.0.0")
+app = FastAPI(title="Amit Portfolio AI Assistant", version="2.1.0")
 request_slots = BoundedSemaphore(3)
 
 app.add_middleware(
@@ -58,6 +61,7 @@ def health():
     return {
         "status": "healthy" if os.getenv("GEMINI_API_KEY") else "degraded",
         "release": RELEASE,
+        "knowledge_revision": KNOWLEDGE_REVISION,
         "model": MODEL,
         "provider": "Gemini",
         "rag_enabled": True,
