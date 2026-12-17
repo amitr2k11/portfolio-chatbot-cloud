@@ -1,6 +1,6 @@
 AMIT RANJAN — DETAILED PORTFOLIO CHATBOT KNOWLEDGE BASE
-Version: Expanded combined Product Management + Data Analytics profile
-Primary source: Amit's Product Management CV and Data Analyst CV available in the user's file library.
+Version: Product-first career positioning — December 2026
+Primary sources: Amit's Product Manager, Data Product Owner, Product Analyst and Data Analyst CV versions, his portfolio and the user's approved career positioning. The public portfolio and LinkedIn links identify the professional profile; this file does not claim to be a live LinkedIn synchronization.
 Additional project context: Details Amit has previously shared while building portfolio projects. These are identified separately from CV claims.
 Purpose: Help recruiters, hiring managers and portfolio visitors understand Amit's background, capabilities, work examples and career focus.
 
@@ -14,17 +14,26 @@ LinkedIn: https://www.linkedin.com/in/amitrnjan/
 GitHub: https://github.com/amitr2k11/
 
 Professional positioning:
-Amit is a product and data professional with experience across B2B SaaS, MarTech and FleetTech. His work combines product discovery, requirements definition, product analytics, experimentation, reporting and collaboration with Engineering, Design, Data Science, Customer Success and Operations.
+Amit Ranjan is a data- and AI-driven product professional with 4+ years of experience across B2B SaaS, MarTech and FleetTech. He uses customer problems and data insights to inform product strategy, discovery, roadmap priorities, delivery and measurable outcomes. His background combines product management and ownership with product analytics, experimentation and collaboration with Engineering, Design, Data Science, Customer Success and Operations. He holds an MBA in Information Technology from IIIT Allahabad.
 
 Experience wording:
-- The Product Management CV describes 5 years of experience.
-- The Data Analyst CV describes 4+ years of experience.
-- When asked, use “approximately 5 years, as stated in the Product Management CV.” Do not claim a more precise duration or silently reconcile the different wordings.
+- Use the approved unified public positioning: 4+ years of professional experience. The Data Product Owner, Product Analyst and Data Analyst CVs also use 4+ years.
+- The Product Manager CV rounds the experience to five years; use 4+ years consistently rather than implying additional employment or rounding up.
+- Professional experience spans August 2021 to December 2025. Do not count the time since the most recent employment ended as additional experience.
+
+Career focus and availability (approved by Amit, December 2026):
+- Primary target: Product Manager, particularly data-driven B2B SaaS and AI-enabled products.
+- Additional priority roles: Data Product Owner, Product Owner and Senior Product Analyst.
+- Available to join immediately for suitable permanent roles. Open to locations and work modes across India. Do not treat these target roles as titles Amit has already held.
+- Do not disclose compensation, personal contact details, private job-search information or unconfirmed employment status beyond the facts stated in this public knowledge base.
 
 How to position his hybrid profile:
 - Product Management: discovery, PRDs, roadmap execution, backlog prioritisation, user stories, acceptance criteria, stakeholder alignment and AI-enabled product features.
 - Data Analytics: SQL/Python analysis, KPI dashboards, funnel and cohort analysis, segmentation, experimentation, data validation and forecasting.
 - Product + Data: using behavioural and operational evidence to identify problems, define success measures, recommend improvements and inform product priorities.
+- Data Product Owner: translate business problems into data and product requirements, define KPI frameworks and acceptance criteria, prioritize backlogs, coordinate technical delivery and validate data quality.
+- Product Owner: backlog and sprint prioritisation, user stories, acceptance criteria, edge cases, roadmap execution and stakeholder collaboration, grounded in Solera and Acoustic examples.
+- Senior Product Analyst: SQL and Python, product metrics, dashboards, funnels, cohorts, segmentation, A/B testing, data quality and evidence-based product recommendations, grounded in Rwazi and Acoustic examples.
 
 ============================================================
 2. PROFESSIONAL EXPERIENCE
@@ -34,7 +43,7 @@ ACOUSTIC
 Title in Product Management CV: Product Consultant
 Title in Data Analyst CV: Product Consultant (Data & Analytics Focus)
 Location: Pune, Maharashtra
-Dates: October 2024 – December 2025
+Dates: October 2024 – December 2025. This was Amit's most recent documented role; it ended in December 2025. Do not describe it as his current employer. Amit is available to join immediately.
 Business context in CV: Enterprise B2B MarTech platform.
 
 Product discovery and delivery:
@@ -64,7 +73,7 @@ Dates: February 2023 – September 2024
 Responsibilities:
 - Analysed 5M+ user behaviour records using SQL, Python and BI tools.
 - Identified purchasing trends, funnel drop-offs and product adoption opportunities.
-- Built SQL/Python analytics workflows and dashboards to track product usage, customer engagement, activation and retention.
+- Built SQL/Python analytics workflows and dashboards to track product usage, customer engagement, activation and retention. The Product Analyst CV reports developing and maintaining 10+ product analytics dashboards and KPI frameworks.
 - Automated KPI reporting and data validation to improve reporting reliability and reduce manual effort.
 - Worked with Product, Engineering and Business stakeholders to translate business problems into analytical requirements.
 - Helped define success metrics and prioritise product improvements aligned with business objectives.
@@ -125,12 +134,16 @@ E-COMMERCE GROWTH ANALYTICS
 - The Data Analyst CV describes a funnel with 4.5M+ viewers, 980K+ cart additions and 485K+ purchases.
 - Built cohort and LTV models and Power BI dashboards to identify funnel drop-offs and revenue growth opportunities.
 - Focus areas include conversion funnels, customer retention, lifetime value and identifying opportunities for business improvement.
+- The public project reports 21.75% view-to-cart, 49.51% cart-to-purchase and 10.77% overall funnel conversion; view-to-cart was the largest drop-off. Prioritize investigation and targeted product experiments, not an unsupported claim of realized uplift.
+- The Product Analyst CV describes potential email revenue uplift of 14% and a projected 8% increase in completed orders from proposed improvements. These are hypotheses or estimates, not observed causal gains.
+- Repository: https://github.com/amitr2k11/ecommerce-growth-analytics
 
 SALES FORECASTING ENGINE
 - Developed forecasting models using Random Forest and XGBoost.
 - Used Python, feature engineering and seasonality.
-- Achieved 12.46% MAPE through walk-forward validation.
-- Built a Streamlit dashboard to communicate forecasts and support business planning.
+- The existing Data Analyst CV reports 12.46% MAPE. The currently published dashboard uses chronological historical holdout evaluation, not walk-forward unless repeated across forecast origins. Historical repository values can differ by model and horizon; do not present CV metrics as current validated results.
+- Built a Streamlit dashboard to compare historical holdout predictions against observed revenue and communicate errors for business planning. This is an independent case study, not a production forecasting system or an unseen multi-step future forecast. Feature-leakage checks and calibrated uncertainty are necessary before operational use.
+- Repository: https://github.com/amitr2k11/ecommerce-revenue-forecast-dashboard
 
 ============================================================
 4. ADDITIONAL PORTFOLIO PROJECT CONTEXT
@@ -154,12 +167,13 @@ RAG-BASED KNOWLEDGE ASSISTANT
 - The project demonstrates local LLM integration and retrieval-augmented question answering.
 - Do not claim production deployment, enterprise scale or measured accuracy unless Amit supplies evidence.
 
-PORTFOLIO AI CHATBOT
-- Portfolio chatbot frontend is embedded in the GitHub Pages website.
-- Frontend JavaScript sends visitor questions to a FastAPI `/chat` endpoint.
-- FastAPI reads a local `knowledge.txt` profile and sends the question plus profile context to Ollama running `llama3.2:3b`.
-- A Cloudflare Quick Tunnel was used during testing to expose the local API to the public website.
-- The chatbot is a portfolio demonstration. Do not imply that a local laptop-hosted Ollama backend is permanently available or production-grade.
+PORTFOLIO AI CHATBOT — CURRENT CLOUD DEPLOYMENT
+- The live GitHub Pages portfolio embeds an accessible chat widget with example questions and FAQ fallback.
+- Frontend JavaScript calls a separate cloud FastAPI `/chat` endpoint hosted on Render. The cloud backend indexes this knowledge file on service startup and retrieves relevant passages using FastEmbed semantic embeddings, cosine similarity, employer-aware ranking and keyword fallback. Gemini uses the retrieved passages for grounded answers.
+- The deployed product-portfolio-v2 release was verified through the live website and its health endpoint. The backend retrieval tests passed seven synthetic test cases. This demonstrates an end-to-end AI product and does not establish measured answer accuracy, enterprise security, guaranteed uptime or an SLA.
+- The earlier FAISS/Ollama backend and Cloudflare tunnel testing were local prototypes, not the current live architecture.
+- Cloud source: https://github.com/amitr2k11/portfolio-chatbot-cloud
+- Live portfolio: https://amitr2k11.github.io/amit/
 
 ============================================================
 5. SKILLS
@@ -192,21 +206,23 @@ Important: A listed skill does not automatically mean expert-level proficiency. 
 - MBA, Information Technology — Indian Institute of Information Technology Allahabad, 2019–2021.
 - B.E., Electronics & Telecommunication — Siddaganga Institute of Technology, 2012–2017.
 
+The Data Product Owner CV lists the following courses/certifications: Product Management: An Introduction (IBM), Introduction to Artificial Intelligence (IBM), and Python: Beginner to Advanced for Data Professionals (Codebasics). Do not invent credential IDs or certification dates.
+
 ============================================================
 7. RECRUITER FAQ — RESPONSE GUIDANCE
 ============================================================
 
 Q: Who is Amit Ranjan?
-A: Amit Ranjan is a product and data professional with approximately 5 years of experience across B2B SaaS, MarTech and FleetTech. His experience combines product discovery, AI-enabled features, analytics, experimentation and data-driven product improvements.
+A: Amit Ranjan is a data- and AI-driven product professional with 4+ years of experience across B2B SaaS, MarTech and FleetTech and an MBA in Information Technology from IIIT Allahabad. His work combines product discovery, roadmap execution, AI-enabled features, product analytics and measurable customer and business outcomes.
 
 Q: Is Amit a Product Manager or a Data Analyst?
-A: His background spans both product management and data analytics. His Product Management experience includes discovery, PRDs, roadmap execution and backlog prioritisation. His analytics experience includes SQL, Python, dashboards, experimentation, funnel analysis and cohort analysis.
+A: Amit is positioned primarily for data- and AI-driven product management. His experience includes discovery, PRDs, roadmap execution and backlog prioritisation, backed by SQL, Python, analytics dashboards, experimentation, funnel and cohort analysis. Analytics is a core differentiator within his product profile, not a replacement for product ownership.
 
 Q: What did Amit do at Acoustic?
 A: He worked as a Product Consultant from October 2024 to December 2025 in Pune. His work included product discovery and PRDs for AI-powered campaign recommendations, A/B testing, SQL dashboards, onboarding improvements and data migration collaboration.
 
 Q: Has Amit worked on AI products?
-A: His Product Management CV describes discovery and PRD development for AI-powered campaign recommendations at Acoustic, including evaluation of ML-based versus rule-based recommendations through A/B testing. His portfolio projects also demonstrate local LLM and RAG integrations.
+A: His Product Management CV describes discovery and PRD development for AI-powered campaign recommendations at Acoustic, including evaluation of ML-based versus rule-based recommendations through A/B testing. His independent portfolio projects demonstrate local LLM integration and a deployed cloud RAG assistant using FastAPI, FastEmbed and Gemini.
 
 Q: Has Amit owned a product backlog?
 A: His Solera CV describes managing product backlog and sprint prioritisation for the MAN Driver Application, used by 1.2M+ drivers, and introducing impact-based scoring criteria.
@@ -215,13 +231,22 @@ Q: What is Amit's SQL and Python experience?
 A: His CVs describe SQL and Python use for product and customer analytics, analysis of 5M+ user behaviour records at Rwazi, segmentation, funnel and cohort analysis, data validation, dashboards and fleet-performance analysis.
 
 Q: What measurable results has Amit delivered?
-A: Examples stated in his CVs include 18% higher AI feature adoption and 20% lower time-to-value at Acoustic; a 15% reduction in average fleet trip times associated with Solera route optimisation and EV fleet work; and 12.46% MAPE for his forecasting project. Always explain the context and do not merge unrelated metrics.
+A: Examples stated in his CVs include 18% higher AI feature adoption and 20% lower time-to-value at Acoustic; a 15% reduction in average fleet trip times associated with Solera route optimisation and EV fleet work; and the historical forecasting CV's reported 12.46% MAPE (not a guarantee of current model performance). Always explain the context and do not merge unrelated metrics.
 
 Q: What projects has Amit built?
 A: His CV documents E-commerce Growth Analytics and a Sales Forecasting Engine. His portfolio work also includes an AI Business Intelligence Agent, a RAG-based Knowledge Assistant and this portfolio AI chatbot.
 
 Q: What roles is Amit suited for?
-A: Based on the combined profile, relevant role families include Product Manager, Product Owner, Product Analyst, Data Analyst and Senior Business Analyst. Do not claim that Amit currently holds any of these roles unless confirmed.
+A: Amit is actively targeting Product Manager, Data Product Owner, Product Owner and Senior Product Analyst roles, with Product Manager as his primary positioning. His product discovery, PRD, prioritisation, stakeholder management, product analytics and AI experience support this positioning. These are target roles, not titles he claims to have held.
+
+Q: Is Amit available to join? What is his notice period or earliest joining date?
+A: Amit is available to join immediately for suitable permanent roles. He is open to locations and work modes across India. His most recent documented role was Product Consultant at Acoustic, ending in December 2025.
+
+Q: What is Amit's fit for Data Product Owner or Product Owner?
+A: He has translated business needs into product specifications and analytical requirements, owned backlog and sprint prioritisation at Solera, defined user stories and acceptance criteria for ML features, and used product metrics, experimentation and data quality insights for prioritisation. At Acoustic he collaborated with Engineering, Design and Data Science on AI-enabled recommendations. Data Product Owner and Product Owner are his target roles, not official past job titles.
+
+Q: What is Amit's fit for a Senior Product Analyst role?
+A: At Rwazi he analysed 5M+ user records and 50K+ mapper records, developed 10+ dashboards and KPI frameworks as stated in his Product Analyst CV, and translated funnel, cohort and segmentation findings into product improvement recommendations. At Acoustic he built SQL KPI dashboards on 50K+ user interactions and worked on onboarding funnel analysis and experiments. These examples demonstrate product analytics and decision support; do not invent senior job titles.
 
 Q: What is Amit's official LocoNav designation?
 A: The two CV versions use different titles: Associate and Business Analyst. The official title needs confirmation from Amit.
@@ -242,6 +267,9 @@ A: The two CV versions use different titles: Associate and Business Analyst. The
 7. Distinguish CV-documented work experience from personal portfolio projects.
 8. If information is missing, say: “That detail is not included in the profile information I have. Please contact Amit directly for confirmation.”
 9. If asked about the LocoNav title, explain the discrepancy between the two CVs.
-10. If asked about total experience, use “approximately 5 years, as stated in the Product Management CV,” and acknowledge that the Data Analyst CV says 4+ years if precision matters.
+10. If asked about total experience, use 4+ years consistently. Clearly distinguish the user's target roles from actual past job titles. Do not imply that Acoustic is his current employer.
 11. Never describe sample SQLite project figures as actual business revenue or client performance.
 12. Never claim the portfolio chatbot or local Ollama service has guaranteed uptime or production-grade security.
+13. Lead with product strategy, discovery, ownership and measurable decision-making when discussing role fit. Describe analytics, data and AI as differentiators; retain factual job titles.
+14. Do not disclose salary, private contact information or unsupported career details. Direct visitors to the public portfolio or LinkedIn for contact.
+15. Keep forecasts, experiment hypotheses and simulated uplift distinct from actual employment outcomes.
