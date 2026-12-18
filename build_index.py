@@ -1,6 +1,6 @@
-"""Optional local retrieval warm-up; production builds on demand from knowledge.txt."""
-from rag_search import CHUNKS, get_semantic_index
+"""Validate the text retrieval index without network or ML dependencies."""
+from rag_search import CHUNKS, retrieve_context
 
 if __name__ == "__main__":
-    _, vectors = get_semantic_index()
-    print(f"Validated {len(CHUNKS)} knowledge chunks; vector shape: {vectors.shape}")
+    assert retrieve_context("Who is Amit Ranjan?")
+    print(f"Validated {len(CHUNKS)} knowledge chunks")
