@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types, errors
 
-from rag_search import retrieve_context
+from rag_search import retrieve_context, faq_answer
 
 load_dotenv()
 
@@ -20,17 +20,17 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-RELEASE = "product-portfolio-v2.1"
+RELEASE = "product-portfolio-v2.2-lightweight"
 KNOWLEDGE_REVISION = sha256(Path(__file__).with_name("knowledge.txt").read_bytes()).hexdigest()[:12]
 
 def get_client():
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise HTTPException(status_code=503, detail="AI service is not configured.")
-    return genai.Client(api_key=api_key)
+    return genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=45000))
 
-app = FastAPI(title="Amit Portfolio AI Assistant", version="2.1.0")
-request_slots = BoundedSemaphore(3)
+app = FastAPI(title="Amit Portfolio AI Assistant", version="2.2.0")
+request_slots = BoundedSemaphore(2)
 
 app.add_middleware(
     CORSMiddleware,
@@ -65,6 +65,7 @@ def health():
         "model": MODEL,
         "provider": "Gemini",
         "rag_enabled": True,
+        "retrieval": "lexical",
         "provider_configured": bool(os.getenv("GEMINI_API_KEY"))
     }
 
@@ -89,7 +90,6 @@ def chat(request: ChatRequest):
 
     client = None
     try:
-        client = get_client()
         context = retrieve_context(
             question,
             top_k=5
@@ -103,6 +103,7 @@ def chat(request: ChatRequest):
                 )
             }
 
+        client = get_client()
         prompt = f"""
 You are Amit Ranjan's professional AI portfolio assistant.
 
@@ -173,11 +174,16 @@ ANSWER:
 
         return {"answer": answer}
 
-    except HTTPException:
+    except HTTPException as error:
+        if error.status_code == 503 and faq_answer(question):
+            return {"answer": faq_answer(question), "source": "verified_faq"}
         raise
 
     except errors.APIError as error:
-        logger.warning("Gemini API request failed")
+        logger.warning("Gemini API request failed: status=%s", getattr(error, "code", "unknown"))
+        fallback = faq_answer(question)
+        if fallback:
+            return {"answer": fallback, "source": "verified_faq"}
 
         raise HTTPException(
             status_code=503,
@@ -185,7 +191,10 @@ ANSWER:
         ) from error
 
     except Exception as error:
-        logger.error("RAG processing failed")
+        logger.error("RAG processing failed: %s", type(error).__name__)
+        fallback = faq_answer(question)
+        if fallback:
+            return {"answer": fallback, "source": "verified_faq"}
 
         raise HTTPException(
             status_code=500,
@@ -195,6 +204,9 @@ ANSWER:
     finally:
         try:
             if client is not None:
-                client.close()
+                try:
+                    client.close()
+                except Exception:
+                    logger.warning("Gemini client cleanup failed")
         finally:
             request_slots.release()
