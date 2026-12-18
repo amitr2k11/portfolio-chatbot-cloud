@@ -2,6 +2,3 @@ fastapi
 uvicorn
 google-genai
 python-dotenv
-faiss-cpu
-fastembed
-numpy
