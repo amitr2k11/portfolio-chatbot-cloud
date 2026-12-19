@@ -8,7 +8,7 @@ from collections import Counter
 
 BASE_DIR = Path(__file__).resolve().parent
 logger = logging.getLogger(__name__)
-COMPANIES = ("acoustic", "rwazi", "solera", "loconav")
+COMPANIES = ("acoustic", "rwazi", "solera", "loconav", "kloudone")
 STOPWORDS = set("a an and are as at be been by can could did do does for from had has have he how i in is it its me of on or our please she should tell that the their them they this to us was were what when where which who will with would you your amit ranjan s".split())
 _RE = re.compile(r"[a-z0-9]+")
 
